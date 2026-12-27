@@ -55,7 +55,7 @@ The same phone requested the unmodified page with the 55-byte and 505-byte reque
 
 The six-PRB run had one failed request after 3.028 s, followed by a 2.606 s success. The board counted 108 GETs for 109 attempts, one bearer restoration, five uplink gaps and four drops. It played all 20,000 half-frames with 1,185 data blocks, zero deferrals and 101 µs minimum feedback margin. The counters cannot link the failed request to a particular radio event.
 
-**Default firmware check.** A clean build of the six-PRB byte lookup build with detailed counters off and the renewable 300 s idle timer registered 22.6 s after RF start. The board reused +15,400 Hz from NVS, reported a UE reply and renewed its timer. Two consecutive tests on this boot used 12 s and then 15 s per request size. Short requests verified 25/25 and 38/38. Long requests verified 9/10 and 7/8. The first long-request failure took 6.034 s and was followed by successful responses without intervention. Longer requests still stall intermittently. The firmware serves the original page with its logo.
+**Default firmware check.** A clean build of the six-PRB byte lookup firmware with detailed counters off and the renewable 300 s idle timer registered 22.6 s after RF start. The board reused +15,400 Hz from NVS, reported a UE reply and renewed its timer. Two consecutive tests on this boot used 12 s and then 15 s per request size. Short requests verified 25/25 and 38/38. Long requests verified 9/10 and 7/8. The first long-request failure took 6.034 s and was followed by successful responses without intervention. Longer requests still stall intermittently. The firmware serves the original page with its logo.
 
 ## B41 TDD throughput on a vivo S17t
 
