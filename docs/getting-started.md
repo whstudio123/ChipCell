@@ -121,7 +121,7 @@ Source `. ../chipcell-idf/export.sh` again in each new terminal. If a submodule 
 
 ### 3. Build and flash
 
-The [defaults](../sdkconfig.defaults) include PSRAM, random access, authentication, IPv4 and the local page. In a clean checkout run the first two commands. The third flashes the board and resets it. **Use only in the closed, authorized setup described above.**
+The [defaults](../sdkconfig.defaults) include PSRAM, random access, authentication, IPv4 and the local page. In a clean checkout, run the first two commands. The third flashes the board and resets it. **Use only in the closed, authorized setup described above.**
 
 ```sh
 idf.py --preview set-target esp32s31
